@@ -1,0 +1,193 @@
+/* Google Fonts */
+@import url('https://fonts.googleapis.com/css?family=Oswald:400,900');
+@import url('https://fonts.googleapis.com/css?family=Lato:400,900');
+
+
+body {
+  font: 16px/1.6 'Oswald', sans-serif;
+  background: rgba(0, 21, 61);
+  color: #ffffff; /* Temporariamente preto para leitura */
+}
+body p {
+  font: 16px/1.6 'Lato', sans-serif;
+  color: #ffffff;
+}
+h1 {
+  font-size: 28px;
+  margin: 15px 0 15px;
+  color: #ffffff;
+}
+h2 {
+  font-size: 24px;
+  margin-top: 0;
+  color: #ffffff;
+}
+h3 {
+  font-size: 20px;
+  margin-top: 0;
+  color: #ffffff;
+}
+h4 {
+  font-size: 18px;
+  margin-top: 0;
+  color: #ffffff;
+}
+
+
+/* Top Bar Section */
+.top-bar {
+  background: rgba(0, 21, 61);
+  height: 70px;
+  padding: 15px 0;
+  color: #ffffff;
+}
+
+/* Search Box */
+.search {
+  background: white;
+  height: 30px;
+  padding: 5px;
+  border-radius: 4px;
+}
+
+/* Header - Main Menu */
+.menu-area {
+  background: rgba(0, 36, 90);
+  padding: 15px 0;
+}
+.menu ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  font-size: 20px;
+}
+.menu ul li {
+  display: inline;
+  margin: 0 20px 0 0;
+}
+.menu ul li:last-child {
+  margin: 0;
+}
+.menu ul li a {
+  text-transform: uppercase;
+  color: #ffffff;
+  text-decoration: none;
+}
+.menu ul li.current-menu-item a {
+  color: #00b7ff;
+}
+
+/* Slide */
+.slide {
+  padding: 25px 0;
+  background: rgba(0, 36, 90, 0.7);
+  color: #ffffff;
+}
+
+
+/* Services */
+.services{ background: rgba(0, 36, 90); padding: 25px 0; color: #fefefe; }
+.services h1{ text-align: center; color: #ffffff; text-transform: uppercase; font-size: 28px; }
+.services .widget-wrapper{ text-align: center; }
+.services .widget-wrapper h2{ text-transform: uppercase; font-size: 1.2em; color: #00b7ff; font-weight: 200; }
+.services .widget-wrapper:first-child{ padding: 15px 0; }
+.services .widget-wrapper img {  border: 5px solid #ffffff;  border-radius: 5px;  padding: 2px;  box-sizing: border-box;  max-width: 100%;  height: auto;}
+
+
+
+/* Middle Area */
+.middle-area {
+  padding: 25px 0;
+}
+.middle-area h1 {
+  color: #ffffff;
+  text-transform: uppercase;
+}
+
+/* Sidebar */
+.sidebar {
+  background: rgba(0, 30, 70);
+  padding: 20px;
+  margin: 0 0 30px;
+  color: #ffffff;
+}
+
+/* Footer */
+footer {
+  background: rgba(0, 21, 61);
+  padding: 15px 0;
+  color: #ffffff;
+  text-align: center;
+}
+.social-media-icons {
+  background: rgba(0, 36, 90);
+  height: 30px;
+  padding: 10px 0;
+}
+.social-media-icons a img {
+  width: 24px;
+  height: 24px;
+  margin: 0 10px;
+}
+
+/* Blog */
+.wp-post-image {
+  float: left;
+  margin: 0 15px 10px 0;
+  max-width: 275px;
+  height: auto;
+  border-radius: 5px;
+}
+.format-image h2 {
+  background: #002d5c;
+  padding: 15px;
+  color: #ffffff;
+}
+.format-video h2 {
+  background: #003366;
+  padding: 15px;
+  color: #ffffff;
+}
+.format-standard h2 {
+  background: #004080;
+  padding: 15px;
+  color: #ffffff;
+}
+.blog article {
+  display: inline-block;
+  margin: 0 0 30px;
+  width: 100%;
+}
+.blog article h2 {
+  margin-bottom: 15px;
+}
+.blog article p > img {
+  width: 100%;
+  height: auto;
+}
+.blog .meta-info p {
+  line-height: 1em;
+  font-weight: bold;
+  color: #ffffff;
+}
+.blog .meta-info p > a {
+  color: #00b7ff;
+  font-weight: normal;
+}
+
+/* Responsivo básico */
+@media (max-width: 768px) {
+  .menu ul li {
+    display: block;
+    margin-bottom: 10px;
+  }
+  .search {
+    width: 100%;
+  }
+}
+
+
+
+
+
+
